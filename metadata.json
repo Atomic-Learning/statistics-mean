@@ -1,22 +1,19 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Statistics: Mean",
+    "slug": "statistics-mean",
+    "description": "An introduction to the mean value, including a brief discussion of the different of symbol used for population mean and sample mean.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "statistics"
     ],
-    "duration": 0,
+    "duration": 3,
     "prerequisites": [
-        "",
-        ""
+        "maths-summation-notation"
     ],
     "related": [
-        "",
-        ""
+        "statistics-median",
+        "statistics-population-variance-standard-deviation"
     ]
 }
