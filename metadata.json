@@ -15,6 +15,7 @@
     ],
     "related": [
         "statistics-median",
-        "statistics-population-variance-standard-deviation"
+        "statistics-population-variance-standard-deviation",
+        "statistics-relative-standard-deviation"
     ]
 }
